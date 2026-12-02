@@ -43,6 +43,8 @@ class ClauseScannerService(BaseModuleService):
 
             entry["_findings"] = findings
             entry["_risk_summary"] = risk_summary
+            if not entry.get("生效版本"):
+                entry["生效版本"] = f"scan-{entry['id']}"
 
             # 延迟写入风险记录（在 edit 上下文外单独处理）
             entry["_pending_risk_entries"] = {

@@ -89,5 +89,6 @@ class RiskEntryService(BaseModuleService):
                 "abnormal": risk_entry.get("严重程度") == "高风险",
                 "_risk_id": risk_entry.get("id"),
                 "_linked_risk": risk_entry.get("登记编号", ""),
+                "_scan_id": risk_entry.get("_scan_id"),
             }
             repl_rows.append(repl_record)

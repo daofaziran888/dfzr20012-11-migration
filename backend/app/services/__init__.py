@@ -11,6 +11,7 @@ from app.services.template import TemplateService
 from app.services.compare import CompareService
 from app.services.approval import ApprovalService
 from app.services.stamp import StampService
+from app.services.evidence import EvidenceService
 from app.services.party_info import PartyInfoService
 from app.services.archive import ArchiveService
 from app.services.expiry import ExpiryService
@@ -31,6 +32,7 @@ SERVICES: dict[str, BaseModuleService] = {
     "compare": CompareService(),
     "approval": ApprovalService(),
     "stamp": StampService(),
+    "evidence": EvidenceService(),
     "party_info": PartyInfoService(),
     "archive": ArchiveService(),
     "expiry": ExpiryService(),
